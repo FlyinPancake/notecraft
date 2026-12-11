@@ -4238,6 +4238,7 @@ dependencies = [
  "sys-locale",
  "tempfile",
  "ttf-parser",
+ "unicode-bidi-mirroring",
  "unicode-segmentation",
  "ureq",
  "web-time",
